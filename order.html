@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Order - ASHY COFFEE END</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="header">
+  <img src="images/logo.jpg" alt="our logo" title="logo" style="width:120px; border:50%;">
+<h1>ASHY COFFEE END</h1>
+<p>KAYEMBA ASHRAF BACS/26D/U/A0238</p>
+<p>Best Coffee In Town</p>
+</div>
+<br>
+<a href="index.html">Home</a>
+<a href="menu.html">Menu</a>
+<a href="order.html">Order</a>
+<a href="about.html">About Us</a>
+<a href="contacts.html">Customer Care</a>
+
+<h2>Make Your Order</h2>
+<p>Your Name:</p>
+<input type="text" id="name">
+<p>Choose Drink / Snack:</p>
+<select id="item" onchange="showPrice()">
+<option value="5000">Espresso - 5,000 UGX</option>
+<option value="7000">Cappuccino - 7,000 UGX</option>
+<option value="8000">Cafe Latte - 8,000 UGX</option>
+<option value="3000">Black Tea - 3,000 UGX</option>
+<option value="2000">Samosa - 2,000 UGX</option>
+<option value="6000">Cake Slice - 6,000 UGX</option>
+</select>
+<p>Quantity:</p>
+<input type="number" id="qty" value="1" onchange="showPrice()">
+<p id="result"></p>
+<button onclick="placeOrder()">Place Order</button>
+<button onclick="cancelOrder()">Cancel</button>
+
+<script>
+function showPrice() {
+  var price = document.getElementById("item").value;
+  var qty = document.getElementById("qty").value;
+  var total = price * qty;
+  var box = document.getElementById("result");
+  box.style.display = "block";
+  box.innerHTML = "Total: " + total + " UGX";
+}
+function placeOrder() {
+  var name = document.getElementById("name").value;
+  alert("Thank you " + name + "! Your order at ASHY COFFEE END is received.");
+}
+function cancelOrder() { alert("Order cancelled"); }
+</script>
+
+<footer>
+<p>ASHY COFFEE END</p>
+<p>Customer Care: +256 740 340 653 | ashycoffee@gmail.com</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Menu - ASHY COFFEE END</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="header">
+  <img src="images/logo.jpg" alt="our logo" title="logo" style="width:120px; border:50%;">
+<h1>ASHY COFFEE END</h1>
+<p>KAYEMBA ASHRAF BACS/26D/U/A0238</p>
+<p>Best Coffee In Town</p>
+</div>
+<br>
+<a href="index.html">Home</a>
+<a href="menu.html">Menu</a>
+<a href="order.html">Order</a>
+<a href="about.html">About Us</a>
+<a href="contacts.html">Customer Care</a>
+
+<h2>Our Menu</h2>
+
+<div class="menu-item">
+<img src="images/espresso 1.webp" alt="espresso" title="espresso">
+<h3>Espresso - 5,000 UGX</h3>
+<p>Strong black coffee, small cup.</p>
+<button onclick="addItem('Espresso')">Add To Order</button>
+</div>
+
+<div class="menu-item">
+<img src="images/cappuccino 1.jpg" alt="cappuccino" title="cappuccino">
+<h3>Cappuccino - 7,000 UGX</h3>
+<p>Coffee with milk and foam.</p>
+<button onclick="addItem('Cappuccino')">Add To Order</button>
+</div>
+
+<div class="menu-item">
+<img src="images/latte.webp" alt="latte" title="latte">
+<h3>Cafe Latte - 8,000 UGX</h3>
+<p>Smooth coffee with plenty milk.</p>
+<button onclick="addItem('Cafe Latte')">Add To Order</button>
+</div>
+
+<div class="menu-item">
+<img src="images/tea.webp" alt="tea image" title="tea">
+<h3>Black Tea - 3,000 UGX</h3>
+<p>Hot African tea.</p>
+<button onclick="addItem('Black Tea')">Add To Order</button>
+</div>
+
+<div class="menu-item">
+<img src="images/samosa.webp" alt="samosa image" title="samosa">
+<h3>Samosa - 2,000 UGX</h3>
+<p>Crispy samosa, best with coffee.</p>
+<button onclick="addItem('Samosa')">Add To Order</button>
+</div>
+
+<div class="menu-item">
+<img src="images/cake.jpg" alt="cake image" title="cake">
+<h3>Cake Slice - 6,000 UGX</h3>
+<p>Soft sweet cake.</p>
+<button onclick="addItem('Cake Slice')">Add To Order</button>
+</div>
+
+<p id="result"></p>
+
+<script>
+function addItem(item) {
+  var box = document.getElementById("result");
+  box.style.display = "block";
+  box.innerHTML = item + " added to your order!";
+}
+</script>
+
+<footer>
+<p>ASHY COFFEE END</p>
+<p>Customer Care: +256 740 340 653 | ashycoffee@gmail.com</p>
+</footer>
+</body>
+</html>

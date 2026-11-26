@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Customer Care - ASHY COFFEE END</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="header">
+  <img src="images/logo.jpg" alt="our logo" title="logo" style="width:120px; border:50%;">
+<h1>ASHY COFFEE END</h1>
+<p>KAYEMBA ASHRAF BACS/26D/U/A0238</p>
+<p>Best Coffee In Town</p>
+</div>
+<br>
+<a href="index.html">Home</a>
+<a href="menu.html">Menu</a>
+<a href="order.html">Order</a>
+<a href="about.html">About Us</a>
+<a href="contacts.html">Customer Care</a>
+
+<h2>Customer Care Service</h2>
+<p><b>We are here to help you!</b></p>
+<p>Phone / WhatsApp: +256 740 340 653</p>
+<p>Email: ashycoffee@gmail.com</p>
+<p>Location: Kampala, Uganda</p>
+<p>Working Hours: Monday - Sunday, 7am - 10pm</p>
+<p>If you have a complaint, appreciation, or inquiry, send us a message below. We reply within 24 hours.</p>
+
+<h2>Send Us A Message</h2>
+<p>Name of Client:</p>
+<input type="text" id="cname">
+<p>Client Email:</p>
+<input type="email">
+<p>Subject:</p>
+<select>
+<option>Appreciation</option>
+<option>Complaint</option>
+<option>Inquiry</option>
+<option>Order Problem</option>
+</select>
+<p>Message:</p>
+<textarea rows="4"></textarea>
+<br><br>
+<button onclick="sendMsg()">Send Message</button>
+<button onclick="cancelMsg()">Cancel</button>
+<p id="result"></p>
+
+<script>
+function sendMsg() {
+  var name = document.getElementById("cname").value;
+  var box = document.getElementById("result");
+  box.style.display = "block";
+  box.innerHTML = "Thank you " + name + "! Your message has been sent to Customer Care. We will reply soon.";
+}
+function cancelMsg() { document.getElementById("result").innerHTML = "Message cancelled."; }
+</script>
+
+<footer>
+<p>ASHY COFFEE END</p>
+<p>Customer Care: +256 740 340 653 | ashycoffee@gmail.com</p>
+</footer>
+</body>
+</html>
